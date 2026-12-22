@@ -11,4 +11,5 @@ coverage/
 package-lock.json
 .no-mistakes/evidence/
 /.planning/
-config.bat
+.env
+.env.*
